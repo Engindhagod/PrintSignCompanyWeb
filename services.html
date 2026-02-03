@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | PrintSign</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="index.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#CE1126',
+            dark: '#0A0A0A',
+            card: '#171717',
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-neutral-50 antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="index.html" class="block">
+        <img src="logo/logo.png" alt="PrintSign Logo" class="h-12 w-auto drop-shadow-sm">
+      </a>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="index.html" class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">About</a>
+        <a href="services.html" class="text-sm font-medium hover:text-primary transition-colors text-dark">Services</a>
+        <a href="contact.html"
+          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Contact</a>
+        <a href="portfolio.html"
+          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Portfolio</a>
+        <a href="index.html#calculator"
+          class="bg-primary hover:bg-neutral-900 text-white px-5 py-2 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
+          Get Quote
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="md:hidden text-neutral-800 hover:text-primary transition-colors">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobileMenu"
+      class="hidden md:hidden bg-white border-b border-neutral-100 absolute w-full left-0 top-full px-6 py-4 space-y-4 shadow-xl">
+      <a href="index.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Home</a>
+      <a href="about.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">About</a>
+      <a href="services.html"
+        class="block text-sm font-medium text-neutral-800 hover:text-primary transition-colors p-2">Services</a>
+      <a href="contact.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Contact</a>
+      <a href="index.html#calculator"
+        class="block text-center bg-primary hover:bg-neutral-900 text-white px-5 py-3 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
+        Get Quote
+      </a>
+    </div>
+  </nav>
+
+  <!-- Services Header -->
+  <header class="pt-40 pb-32 lg:pt-64 lg:pb-48 text-center text-white">
+    <h1 class="text-6xl md:text-8xl font-extrabold mb-8 animate-fade-up">Our Premium <span
+        class="text-gradient">Services</span></h1>
+    <p class="text-xl md:text-2xl text-neutral-400 max-w-3xl mx-auto animate-fade-up delay-100">
+      From business cards to large-scale billboards, we deliver quality that speaks for your brand.
+    </p>
+  </header>
+
+  <!-- Process / How We Work -->
+  <section class="py-12 bg-neutral-900 border-b border-neutral-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+        <!-- Step 1 -->
+        <div class="text-center group">
+          <div
+            class="relative w-16 h-16 mx-auto mb-4 bg-card rounded-2xl flex items-center justify-center border border-neutral-700 group-hover:border-primary transition-colors">
+            <span
+              class="absolute -top-2 -right-2 w-6 h-6 bg-primary text-white text-xs font-bold rounded-full flex items-center justify-center">1</span>
+            <i class="fas fa-comments text-2xl text-neutral-400 group-hover:text-primary transition-colors"></i>
+          </div>
+          <h3 class="text-white font-bold mb-1">Consultation</h3>
+          <p class="text-neutral-500 text-sm">We discuss your needs.</p>
+        </div>
+        <!-- Step 2 -->
+        <div class="text-center group">
+          <div
+            class="relative w-16 h-16 mx-auto mb-4 bg-card rounded-2xl flex items-center justify-center border border-neutral-700 group-hover:border-primary transition-colors">
+            <span
+              class="absolute -top-2 -right-2 w-6 h-6 bg-primary text-white text-xs font-bold rounded-full flex items-center justify-center">2</span>
+            <i class="fas fa-paint-brush text-2xl text-neutral-400 group-hover:text-primary transition-colors"></i>
+          </div>
+          <h3 class="text-white font-bold mb-1">Design</h3>
+          <p class="text-neutral-500 text-sm">Our team creates magic.</p>
+        </div>
+        <!-- Step 3 -->
+        <div class="text-center group">
+          <div
+            class="relative w-16 h-16 mx-auto mb-4 bg-card rounded-2xl flex items-center justify-center border border-neutral-700 group-hover:border-primary transition-colors">
+            <span
+              class="absolute -top-2 -right-2 w-6 h-6 bg-primary text-white text-xs font-bold rounded-full flex items-center justify-center">3</span>
+            <i class="fas fa-print text-2xl text-neutral-400 group-hover:text-primary transition-colors"></i>
+          </div>
+          <h3 class="text-white font-bold mb-1">Printing</h3>
+          <p class="text-neutral-500 text-sm">High-quality production.</p>
+        </div>
+        <!-- Step 4 -->
+        <div class="text-center group">
+          <div
+            class="relative w-16 h-16 mx-auto mb-4 bg-card rounded-2xl flex items-center justify-center border border-neutral-700 group-hover:border-primary transition-colors">
+            <span
+              class="absolute -top-2 -right-2 w-6 h-6 bg-primary text-white text-xs font-bold rounded-full flex items-center justify-center">4</span>
+            <i class="fas fa-shipping-fast text-2xl text-neutral-400 group-hover:text-primary transition-colors"></i>
+          </div>
+          <h3 class="text-white font-bold mb-1">Delivery</h3>
+          <p class="text-neutral-500 text-sm">Straight to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="max-w-7xl mx-auto px-6 py-20">
+    <div class="grid md:grid-cols-3 gap-8">
+      <!-- Service 1 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-100">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img src="logo/employeeJacketupdated.png" alt="Banners"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Large Format Banners</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">High-resolution banners suitable for indoor
+          and outdoor use. Durable, vibrant, and eye-catching.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+
+      <!-- Service 2 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-200">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img src="https://i.etsystatic.com/19101601/r/il/39491f/3348655846/il_570xN.3348655846_dmuc.jpg"
+            alt="Stickers" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Vinyl Stickers</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">Custom die-cut stickers with premium adhesive.
+          Perfect for branding, packaging, and giveaways.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+
+      <!-- Service 3 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-300">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img
+            src="https://s.tmimgcdn.com/scr/800x500/232700/professional-red-and-black-business-card_232745-original.jpg"
+            alt="Business Cards"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Business Cards</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">Make a lasting first impression with our matte,
+          glossy, or textured business cards.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+
+      <!-- Service 4 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-100">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img src="logo/Multiple Flyer Mockup PSD.png" alt="Flyers"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Flyers & Brochures</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">Spread the word effectively with high-impact
+          flyers. Available in various sizes and folds.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+
+      <!-- Service 5 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-200">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img src="logo/ShoppinBagPrintSign.jpg" alt="Billboards"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Advertising Billboards</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">Command attention with large-scale billboards.
+          Weather-resistant and ultra-vibrant print.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+
+      <!-- Service 6 -->
+      <div
+        class="glass p-8 rounded-2xl hover:-translate-y-2 transition-transform duration-300 animate-fade-up delay-300">
+        <div class="h-48 bg-card rounded-xl mb-6 overflow-hidden relative group">
+          <img src="logo/MOHAMED ID (1).png" alt="ID Cards"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+          <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors"></div>
+        </div>
+        <h3 class="text-2xl font-bold mb-2">Corporate ID Cards</h3>
+        <p class="text-neutral-400 mb-4 text-sm leading-relaxed">Secure and professional ID cards for your
+          employees, complete with lanyards and holders.</p>
+        <a href="index.html#calculator" class="text-primary font-medium hover:underline">Calculate Price
+          &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-20 bg-neutral-900 border-t border-neutral-800">
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl font-bold mb-10 text-center">Frequently Asked <span class="text-gradient">Questions</span>
+      </h2>
+
+      <div class="space-y-4">
+        <!-- Q1 -->
+        <div class="glass rounded-xl overflow-hidden group" tabindex="0">
+          <div class="p-6 flex justify-between items-center cursor-pointer select-none">
+            <h3 class="font-bold text-white group-focus:text-primary transition-colors">How long does printing take?
+            </h3>
+            <i class="fas fa-chevron-down text-neutral-400 transform group-focus:rotate-180 transition-transform"></i>
+          </div>
+          <div class="hidden group-focus:block px-6 pb-6 text-neutral-400 text-sm leading-relaxed animate-fade-down">
+            Printing times vary by service. Business cards and flyers typically take 2-4 business days. Detailed signs
+            and banners may take 3-5 days. Expedited services are available upon request.
+          </div>
+        </div>
+
+        <!-- Q2 -->
+        <div class="glass rounded-xl overflow-hidden group" tabindex="0">
+          <div class="p-6 flex justify-between items-center cursor-pointer select-none">
+            <h3 class="font-bold text-white group-focus:text-primary transition-colors">Do you offer design services?
+            </h3>
+            <i class="fas fa-chevron-down text-neutral-400 transform group-focus:rotate-180 transition-transform"></i>
+          </div>
+          <div class="hidden group-focus:block px-6 pb-6 text-neutral-400 text-sm leading-relaxed animate-fade-down">
+            Yes! We have a team of professional graphic designers who can help bring your vision to life. You can also
+            submit your own print-ready designs.
+          </div>
+        </div>
+
+        <!-- Q3 -->
+        <div class="glass rounded-xl overflow-hidden group" tabindex="0">
+          <div class="p-6 flex justify-between items-center cursor-pointer select-none">
+            <h3 class="font-bold text-white group-focus:text-primary transition-colors">What file formats do you accept?
+            </h3>
+            <i class="fas fa-chevron-down text-neutral-400 transform group-focus:rotate-180 transition-transform"></i>
+          </div>
+          <div class="hidden group-focus:block px-6 pb-6 text-neutral-400 text-sm leading-relaxed animate-fade-down">
+            We accept PDF, AI, PSD, EPS, JPG, and PNG files. For best results, please ensure your files are at least 300
+            DPI and in CMYK color mode.
+          </div>
+        </div>
+
+        <!-- Q4 -->
+        <div class="glass rounded-xl overflow-hidden group" tabindex="0">
+          <div class="p-6 flex justify-between items-center cursor-pointer select-none">
+            <h3 class="font-bold text-white group-focus:text-primary transition-colors">Do you deliver outside
+              Mogadishu?</h3>
+            <i class="fas fa-chevron-down text-neutral-400 transform group-focus:rotate-180 transition-transform"></i>
+          </div>
+          <div class="hidden group-focus:block px-6 pb-6 text-neutral-400 text-sm leading-relaxed animate-fade-down">
+            Yes, we ship our products across Somalia. Delivery fees and times vary depending on the destination. Contact
+            us for a shipping quote.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands / Stats Section -->
+  <section class="py-16 border-y border-neutral-800 bg-black">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">500+</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Happy Clients</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">1.2k</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Projects Done</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">24/7</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Support</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">7yr</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <!-- Facebook CTA Section -->
+  <section class="relative py-24 flex items-center justify-center overflow-hidden bg-black">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1920"
+        alt="Social Background" class="w-full h-full object-cover opacity-60">
+      <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-black/80 mix-blend-multiply"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div
+        class="inline-flex items-center justify-center w-20 h-20 bg-white rounded-full mb-8 shadow-2xl animate-bounce">
+        <i class="fab fa-facebook-f text-4xl text-primary"></i>
+      </div>
+      <h2 class="text-4xl md:text-6xl font-bold text-white mb-6">Join Our <span class="text-white">Community</span></h2>
+      <p class="text-xl text-neutral-200 mb-10 leading-relaxed max-w-2xl mx-auto">
+        Stay updated with our latest designs, offers, and printing tips. Join 500+ happy clients on our Facebook
+        page!
+      </p>
+      <a href="https://www.facebook.com/printsignso" target="_blank"
+        class="inline-flex items-center gap-3 bg-white text-primary px-10 py-5 rounded-full text-xl font-bold hover:bg-neutral-100 transition-all shadow-xl hover:scale-105">
+        <i class="fab fa-facebook"></i> Follow @printsignso
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-neutral-200 pt-16 pb-8 text-neutral-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+        <div class="col-span-1 md:col-span-2">
+          <a href="#" class="block mb-4">
+            <img src="logo/logo.png" alt="PrintSign Logo"
+              class="h-16 w-auto drop-shadow-sm opacity-90 hover:opacity-100 transition-opacity">
+          </a>
+          <p class="text-neutral-600 max-w-sm">
+            Your trusted partner for all printing and branding solutions. Quality, speed, and affordability
+            guaranteed.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold text-black mb-6">Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-neutral-600 hover:text-primary transition-colors">Home</a>
+            </li>
+            <li><a href="about.html" class="text-neutral-600 hover:text-primary transition-colors">About</a>
+            </li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-primary transition-colors">Services</a></li>
+            <li><a href="contact.html" class="text-neutral-600 hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-black mb-6">Contact</h4>
+          <ul class="space-y-3 text-neutral-600">
+            <li><i class="fas fa-map-marker-alt w-6 text-primary"></i> Jama Tower, Room 203 Howlwadaag, Mogadishu</li>
+            <li><i class="fas fa-phone w-6 text-primary"></i>
+              <a href="https://wa.me/252619744847" class="hover:text-primary transition-colors">+252 619744847</a> /
+              <a href="https://wa.me/252614417352" class="hover:text-primary transition-colors">+252 614417352</a>
+            </li>
+            <li><i class="fas fa-envelope w-6 text-primary"></i> info@printsign.com</li>
+            <li><i class="fab fa-facebook w-6 text-primary"></i> <a href="https://www.facebook.com/printsignso"
+                target="_blank" class="hover:text-primary transition-colors">PrintSign</a></li>
+            <li><i class="fab fa-tiktok w-6 text-primary"></i> <a href="https://www.tiktok.com/@printsignso"
+                target="_blank" class="hover:text-primary transition-colors">@printsignso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-neutral-200 pt-8 text-center text-neutral-500 text-sm">
+        &copy; 2024 PrintSign Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

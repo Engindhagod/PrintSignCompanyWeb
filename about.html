@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | PrintSign</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="index.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#CE1126',
+            dark: '#0A0A0A',
+            card: '#171717',
+          },
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-dark text-neutral-50 antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+
+  <!-- Navbar -->
+  <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <!-- Logo -->
+      <a href="index.html" class="block">
+        <!-- Added white-logo class for better visibility on dark bg -->
+        <img src="logo/logo.png" alt="PrintSign Logo" class="h-12 w-auto drop-shadow-sm">
+      </a>
+
+      <div class="hidden md:flex items-center space-x-8">
+        <a href="index.html" class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Home</a>
+        <a href="about.html" class="text-sm font-medium hover:text-primary transition-colors text-dark">About</a>
+        <a href="services.html"
+          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Services</a>
+        <a href="contact.html"
+          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Contact</a>
+        <a href="portfolio.html"
+          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Portfolio</a>
+        <a href="index.html#calculator"
+          class="bg-primary hover:bg-neutral-900 text-white px-5 py-2 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
+          Get Quote
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobileMenuBtn" class="md:hidden text-neutral-800 hover:text-primary transition-colors">
+        <i class="fas fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobileMenu"
+      class="hidden md:hidden bg-white border-b border-neutral-100 absolute w-full left-0 top-full px-6 py-4 space-y-4 shadow-xl">
+      <a href="index.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Home</a>
+      <a href="about.html"
+        class="block text-sm font-medium text-neutral-800 hover:text-primary transition-colors p-2">About</a>
+      <a href="services.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Services</a>
+      <a href="contact.html"
+        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Contact</a>
+      <a href="index.html#calculator"
+        class="block text-center bg-primary hover:bg-neutral-900 text-white px-5 py-3 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
+        Get Quote
+      </a>
+    </div>
+  </nav>
+
+  <!-- About Content -->
+  <header class="pt-40 pb-32 lg:pt-64 lg:pb-48 text-center text-white">
+    <h1 class="text-6xl md:text-8xl font-extrabold mb-8 animate-fade-up">About <span
+        class="text-gradient">PrintSign</span>
+    </h1>
+    <p class="text-xl md:text-2xl text-neutral-400 max-w-3xl mx-auto animate-fade-up delay-100">
+      Innovating the printing industry with passion and precision.
+    </p>
+  </header>
+
+  <section class="max-w-4xl mx-auto px-6 pb-20">
+    <div class="glass p-10 rounded-3xl animate-fade-up delay-100 relative overflow-hidden">
+      <!-- Decor -->
+      <div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -z-10"></div>
+
+      <div class="space-y-6 text-neutral-300 text-lg leading-relaxed">
+        <p>
+          <span class="text-white font-bold text-xl">PrintSign</span> was founded with a singular mission: to
+          revolutionize the printing industry in Somalia by combining cutting-edge technology with unmatched
+          creativity.
+        </p>
+        <p>
+          We understand that your brand is your most valuable asset. That's why we don't just print; we
+          partner with you to create visual experiences that captivate your audience. From small startups to
+          large corporations, we have served hundreds of satisfied clients with dedication and precision.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-6 mt-8">
+          <div class="bg-card p-6 rounded-xl border border-neutral-800">
+            <i class="fas fa-bullseye text-3xl text-primary mb-4"></i>
+            <h3 class="text-white font-bold mb-2">Our Mission</h3>
+            <p class="text-sm">To provide accessible, high-quality printing solutions that empower
+              businesses to grow.</p>
+          </div>
+          <div class="bg-card p-6 rounded-xl border border-neutral-800">
+            <i class="fas fa-lightbulb text-3xl text-primary mb-4"></i>
+            <h3 class="text-white font-bold mb-2">Our Vision</h3>
+            <p class="text-sm">To be the leading creative hub for branding and design across East Africa.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Team Section -->
+  <section class="py-20 bg-neutral-900">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-5xl font-bold mb-12">Meet the <span class="text-gradient">Team</span></h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <!-- Team Member 1 -->
+        <div class="group relative overflow-hidden rounded-2xl">
+          <img src="logo/Ahmed -jama.jpeg" alt="Team Member"
+            class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div
+            class="absolute bottom-0 left-0 w-full p-6 text-left transform translate-y-4 group-hover:translate-y-0 transition-transform">
+            <h3 class="text-xl font-bold text-white">Ahmed Jama</h3>
+            <p class="text-primary text-sm font-medium mb-2">CEO & Founder</p>
+            <p class="text-neutral-400 text-xs opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+              Visionary leader with 10+ years in the printing industry.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="group relative overflow-hidden rounded-2xl">
+          <img src="logo/Eng_Indhagod.jpeg"
+            class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div
+            class="absolute bottom-0 left-0 w-full p-6 text-left transform translate-y-4 group-hover:translate-y-0 transition-transform">
+            <h3 class="text-xl font-bold text-white">Eng Indhagod </h3>
+            <p class="text-primary text-sm font-medium mb-2">Creative Director</p>
+            <p class="text-neutral-400 text-xs opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+              Award-winning designer passionate about brand identity.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="group relative overflow-hidden rounded-2xl">
+          <img src="logo/Mohamed-Nur.jpeg" alt="Team Member"
+            class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div
+            class="absolute bottom-0 left-0 w-full p-6 text-left transform translate-y-4 group-hover:translate-y-0 transition-transform">
+            <h3 class="text-xl font-bold text-white">Mohamed Nur</h3>
+            <p class="text-primary text-sm font-medium mb-2">Operations Manager</p>
+            <p class="text-neutral-400 text-xs opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+              Ensuring every print job meets our high standards.
+            </p>
+          </div>
+        </div>
+
+        <!-- Team Member 4 -->
+        <div class="group relative overflow-hidden rounded-2xl">
+          <img src="logo/Dahir-Abdi.jpeg" alt="Team Member"
+            class="w-full h-80 object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+          <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
+          <div
+            class="absolute bottom-0 left-0 w-full p-6 text-left transform translate-y-4 group-hover:translate-y-0 transition-transform">
+            <h3 class="text-xl font-bold text-white">Daahir Abdi</h3>
+            <p class="text-primary text-sm font-medium mb-2">Lead Technician</p>
+            <p class="text-neutral-400 text-xs opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+              Expert in large format printing and machine maintenance.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Journey (Timeline) -->
+  <section class="py-20 bg-dark relative overflow-hidden">
+    <!-- Background Elements -->
+    <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-neutral-800 to-transparent">
+    </div>
+
+    <div class="max-w-4xl mx-auto px-6">
+      <h2 class="text-3xl md:text-5xl font-bold mb-16 text-center">Our <span class="text-gradient">Journey</span></h2>
+
+      <div
+        class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-neutral-800 before:to-transparent">
+
+        <!-- Timeline Item 1 -->
+        <div
+          class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border border-neutral-700 bg-neutral-900 group-[.is-active]:bg-primary group-[.is-active]:border-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors">
+            <i class="fas fa-seedling text-white text-xs"></i>
+          </div>
+          <div
+            class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl glass border-neutral-800 hover:border-primary/30 transition-all">
+            <div class="flex items-center justify-between space-x-2 mb-1">
+              <div class="font-bold text-white">Founded</div>
+              <time class="font-mono italic text-primary">2019</time>
+            </div>
+            <div class="text-neutral-400 text-sm">PrintSign started as a small design shop in Mogadishu with a single
+              printer and big dreams.</div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 2 -->
+        <div
+          class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border border-neutral-700 bg-neutral-900 group-[.is-active]:bg-primary group-[.is-active]:border-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors">
+            <i class="fas fa-expand-arrows-alt text-white text-xs"></i>
+          </div>
+          <div
+            class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl glass border-neutral-800 hover:border-primary/30 transition-all">
+            <div class="flex items-center justify-between space-x-2 mb-1">
+              <div class="font-bold text-white">Expansion</div>
+              <time class="font-mono italic text-primary">2022</time>
+            </div>
+            <div class="text-neutral-400 text-sm">We expanded our services to include large format printing and signage
+              to meet growing demand.</div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div
+          class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border border-neutral-700 bg-neutral-900 group-[.is-active]:bg-primary group-[.is-active]:border-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors">
+            <i class="fas fa-award text-white text-xs"></i>
+          </div>
+          <div
+            class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl glass border-neutral-800 hover:border-primary/30 transition-all">
+            <div class="flex items-center justify-between space-x-2 mb-1">
+              <div class="font-bold text-white">Market Leader</div>
+              <time class="font-mono italic text-primary">2024</time>
+            </div>
+            <div class="text-neutral-400 text-sm">Recognized as the top branding agency in the region, serving major
+              corporate clients.</div>
+          </div>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
+          <div
+            class="flex items-center justify-center w-10 h-10 rounded-full border border-neutral-700 bg-neutral-900 group-[.is-active]:bg-primary group-[.is-active]:border-primary shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 z-10 transition-colors">
+            <i class="fas fa-rocket text-white text-xs"></i>
+          </div>
+          <div
+            class="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] p-6 rounded-2xl glass border-neutral-800 hover:border-primary/30 transition-all">
+            <div class="flex items-center justify-between space-x-2 mb-1">
+              <div class="font-bold text-white">Going Digital</div>
+              <time class="font-mono italic text-primary">2026</time>
+            </div>
+            <div class="text-neutral-400 text-sm">Launching our online platform to provide seamless remote ordering and
+              instant quotes.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-20 bg-neutral-900 relative">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="space-y-8">
+          <h2 class="text-3xl md:text-5xl font-bold">Why <span class="text-gradient">PrintSign?</span></h2>
+          <p class="text-neutral-400 text-lg leading-relaxed">
+            We blend creativity with technical expertise to deliver print solutions that stand out. Our commitment to
+            quality ensures your brand looks its best, every time.
+          </p>
+
+          <ul class="space-y-4">
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Advanced Digital Printing Technology</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Expert Design Support Team</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Fast Turnaround & Delivery</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Sustainable & Eco-Friendly Printing</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Custom Branding & Design Solutions</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                <i class="fas fa-check"></i>
+              </div>
+              <span class="text-neutral-300">Quality Assurance & Testing</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="relative">
+          <div class="absolute - inset-4 bg-primary/20 rounded-3xl blur-2xl -z-10 "></div>
+          <img class="h-[600px] w-full object-cover rounded-3xl shadow-2xl border border-neutral-800"  src="logo/PrintSignposter.png"
+            alt="Printing Process">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brands / Stats Section -->
+  <section class="py-16 border-y border-neutral-800 bg-black">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">500+</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Happy Clients</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">1.2k</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Projects Done</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">24/7</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Support</span>
+        </div>
+        <div class="space-y-2">
+          <span class="text-4xl md:text-5xl font-bold text-white block">7yr</span>
+          <span class="text-neutral-500 text-sm uppercase tracking-wider">Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </section>
+
+  <!-- Facebook CTA Section -->
+  <section class="relative py-24 flex items-center justify-center overflow-hidden bg-black">
+    <!-- Background Image with Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1920"
+        alt="Social Background" class="w-full h-full object-cover opacity-60">
+      <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-black/80 mix-blend-multiply"></div>
+    </div>
+
+    <div class="relative z-10 text-center px-6 max-w-4xl mx-auto">
+      <div
+        class="inline-flex items-center justify-center w-20 h-20 bg-white rounded-full mb-8 shadow-2xl animate-bounce">
+        <i class="fab fa-facebook-f text-4xl text-primary"></i>
+      </div>
+      <h2 class="text-4xl md:text-6xl font-bold text-white mb-6">Join Our <span class="text-white">Community</span></h2>
+      <p class="text-xl text-neutral-200 mb-10 leading-relaxed max-w-2xl mx-auto">
+        Stay updated with our latest designs, offers, and printing tips. Join 500+ happy clients on our Facebook
+        page!
+      </p>
+      <a href="https://www.facebook.com/printsignso" target="_blank"
+        class="inline-flex items-center gap-3 bg-white text-primary px-10 py-5 rounded-full text-xl font-bold hover:bg-neutral-100 transition-all shadow-xl hover:scale-105">
+        <i class="fab fa-facebook"></i> Follow @printsignso
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-neutral-200 pt-16 pb-8 text-neutral-800">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-4 gap-12 mb-12">
+        <div class="col-span-1 md:col-span-2">
+          <a href="#" class="block mb-4">
+            <img src="logo/logo.png" alt="PrintSign Logo"
+              class="h-16 w-auto drop-shadow-sm opacity-90 hover:opacity-100 transition-opacity">
+          </a>
+          <p class="text-neutral-600 max-w-sm">
+            Your trusted partner for all printing and branding solutions. Quality, speed, and affordability
+            guaranteed.
+          </p>
+        </div>
+        <div>
+          <h4 class="font-bold text-black mb-6">Links</h4>
+          <ul class="space-y-3">
+            <li><a href="index.html" class="text-neutral-600 hover:text-primary transition-colors">Home</a>
+            </li>
+            <li><a href="about.html" class="text-neutral-600 hover:text-primary transition-colors">About</a>
+            </li>
+            <li><a href="services.html" class="text-neutral-600 hover:text-primary transition-colors">Services</a></li>
+            <li><a href="contact.html" class="text-neutral-600 hover:text-primary transition-colors">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-bold text-black mb-6">Contact</h4>
+          <ul class="space-y-3 text-neutral-600">
+            <li><i class="fas fa-map-marker-alt w-6 text-primary"></i> Jama Tower, Room 203 Howlwadaag, Mogadishu</li>
+            <li><i class="fas fa-phone w-6 text-primary"></i>
+              <a href="https://wa.me/252619744847" class="hover:text-primary transition-colors">+252 619744847</a> /
+              <a href="https://wa.me/252614417352" class="hover:text-primary transition-colors">+252 614417352</a>
+            </li>
+            <li><i class="fas fa-envelope w-6 text-primary"></i> info@printsign.com</li>
+            <li><i class="fab fa-facebook w-6 text-primary"></i> <a href="https://www.facebook.com/printsignso"
+                target="_blank" class="hover:text-primary transition-colors">PrintSign</a></li>
+            <li><i class="fab fa-tiktok w-6 text-primary"></i> <a href="https://www.tiktok.com/@printsignso"
+                target="_blank" class="hover:text-primary transition-colors">@printsignso</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-neutral-200 pt-8 text-center text-neutral-500 text-sm">
+        &copy; 2024 PrintSign Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
