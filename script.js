@@ -55,21 +55,21 @@ if (calculateBtn && serviceSelect && quantityInput && resultDiv && errorDiv) {
     // Dynamic DOM update
     resultDiv.innerHTML = `
         <div class="animate-fade-up">
-            <p class="text-slate-400 text-sm uppercase tracking-wider mb-1">Estimated Total</p>
-            <p class="text-4xl font-bold text-white mb-4">$${totalPrice.toFixed(2)}</p>
+            <p class="text-neutral-500 dark:text-neutral-400 text-sm uppercase tracking-wider mb-1">Estimated Total</p>
+            <p class="text-4xl font-bold text-neutral-900 dark:text-white mb-4">$${totalPrice.toFixed(2)}</p>
             
-            <div class="text-left bg-slate-900/50 p-4 rounded-lg space-y-2 text-sm border border-slate-700">
+            <div class="text-left bg-white dark:bg-neutral-800/50 p-4 rounded-lg space-y-2 text-sm border border-neutral-200 dark:border-neutral-700 transition-colors">
                 <div class="flex justify-between">
-                    <span class="text-slate-400">Service:</span>
-                    <span class="text-slate-200 capitalize">${serviceName}</span>
+                    <span class="text-neutral-500 dark:text-neutral-400">Service:</span>
+                    <span class="text-neutral-800 dark:text-neutral-200 capitalize">${serviceName}</span>
                 </div>
                 <div class="flex justify-between">
-                    <span class="text-slate-400">Quantity:</span>
-                    <span class="text-slate-200">${quantity}</span>
+                    <span class="text-neutral-500 dark:text-neutral-400">Quantity:</span>
+                    <span class="text-neutral-800 dark:text-neutral-200">${quantity}</span>
                 </div>
                 <div class="flex justify-between">
-                    <span class="text-slate-400">Unit Price:</span>
-                    <span class="text-slate-200">$${services[service]}</span>
+                    <span class="text-neutral-500 dark:text-neutral-400">Unit Price:</span>
+                    <span class="text-neutral-800 dark:text-neutral-200">$${services[service].toFixed(2)}</span>
                 </div>
             </div>
             
@@ -131,4 +131,73 @@ window.addEventListener("DOMContentLoaded", () => {
     if (savedService) serviceSelect.value = savedService;
     if (savedQuantity) quantityInput.value = savedQuantity;
   }
+
+  // Theme Toggle Logic
+  const themeToggleBtn = document.getElementById('themeToggleBtn');
+  const html = document.documentElement;
+  const themeIcon = themeToggleBtn?.querySelector('i');
+
+  // Check Local Storage or System Preference
+  if (localStorage.theme === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    html.classList.add('dark');
+    if (themeIcon) {
+      themeIcon.classList.remove('fa-moon');
+      themeIcon.classList.add('fa-sun');
+    }
+  } else {
+    html.classList.remove('dark');
+    if (themeIcon) {
+      themeIcon.classList.remove('fa-sun');
+      themeIcon.classList.add('fa-moon');
+    }
+  }
+
+  // Toggle Event Listener
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      html.classList.toggle('dark');
+
+      if (html.classList.contains('dark')) {
+        localStorage.theme = 'dark';
+        if (themeIcon) {
+          themeIcon.classList.remove('fa-moon');
+          themeIcon.classList.add('fa-sun');
+        }
+      } else {
+        localStorage.theme = 'light';
+        if (themeIcon) {
+          themeIcon.classList.remove('fa-sun');
+          themeIcon.classList.add('fa-moon');
+        }
+      }
+    });
+  }
+  // Scroll Animation Observer
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: "0px 0px -50px 0px"
+  };
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('active');
+        observer.unobserve(entry.target); // Only animate once
+      }
+    });
+  }, observerOptions);
+
+  // Observe manually added reveal elements
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale').forEach(el => {
+    observer.observe(el);
+  });
+
+  // Optional: Auto-add reveal to major sections if not present (progressive enhancement)
+  // This ensures even without manual HTML edits, the site feels alive
+  document.querySelectorAll('section h2, section h3, section p, .card').forEach(el => {
+    if (!el.classList.contains('reveal') && !el.classList.contains('reveal-left') && !el.classList.contains('reveal-right')) {
+      el.classList.add('reveal');
+      observer.observe(el);
+    }
+  });
 });

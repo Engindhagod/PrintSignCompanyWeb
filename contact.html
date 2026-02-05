@@ -9,6 +9,7 @@
   <link rel="stylesheet" href="index.css">
   <script>
     tailwind.config = {
+      darkMode: 'class',
       theme: {
         extend: {
           colors: {
@@ -26,48 +27,59 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
 
-<body class="bg-dark text-neutral-50 antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+<body
+  class="bg-white dark:bg-dark text-neutral-900 dark:text-neutral-50 antialiased overflow-x-hidden selection:bg-primary selection:text-white transition-colors duration-300">
 
   <!-- Navbar -->
   <nav class="fixed w-full z-50 glass-nav transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
       <!-- Logo -->
       <a href="index.html" class="block">
-        <!-- No white-logo class -->
-        <img src="logo/logo.png" alt="PrintSign Logo" class="h-12 w-auto drop-shadow-sm">
+        <img src="logo/image.png" alt="PrintSign Logo"
+          class="h-12 w-auto drop-shadow-sm dark:brightness-0 dark:invert transition-all duration-300">
       </a>
 
       <div class="hidden md:flex items-center space-x-8">
-        <a href="index.html" class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Home</a>
-        <a href="about.html" class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">About</a>
+        <a href="index.html"
+          class="text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors">Home</a>
+        <a href="about.html"
+          class="text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors">About</a>
         <a href="services.html"
-          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Services</a>
-        <a href="contact.html" class="text-sm font-medium hover:text-primary transition-colors text-dark">Contact</a>
+          class="text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors">Services</a>
+        <a href="contact.html"
+          class="text-sm font-medium hover:text-primary transition-colors text-dark dark:text-white">Contact</a>
         <a href="portfolio.html"
-          class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors">Portfolio</a>
+          class="text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors">Portfolio</a>
         <a href="index.html#calculator"
           class="bg-primary hover:bg-neutral-900 text-white px-5 py-2 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
           Get Quote
         </a>
       </div>
 
-      <!-- Mobile Menu Button -->
-      <button id="mobileMenuBtn" class="md:hidden text-neutral-800 hover:text-primary transition-colors">
-        <i class="fas fa-bars text-xl"></i>
-      </button>
+      <!-- Mobile Actions (Theme Toggle & Menu) -->
+      <div class="flex items-center gap-4">
+        <button id="mobileMenuBtn"
+          class="md:hidden text-neutral-800 dark:text-neutral-200 hover:text-primary transition-colors">
+          <i class="fas fa-bars text-xl"></i>
+        </button>
+
+        <button id="themeToggleBtn" class="text-neutral-800 dark:text-neutral-200 hover:text-primary transition-colors">
+          <i class="fas fa-moon text-xl"></i>
+        </button>
+      </div>
     </div>
 
     <!-- Mobile Menu (Hidden by default) -->
     <div id="mobileMenu"
-      class="hidden md:hidden bg-white border-b border-neutral-100 absolute w-full left-0 top-full px-6 py-4 space-y-4 shadow-xl">
+      class="hidden md:hidden bg-white dark:bg-neutral-900 border-b border-neutral-100 dark:border-neutral-800 absolute w-full left-0 top-full px-6 py-4 space-y-4 shadow-xl transition-colors duration-300">
       <a href="index.html"
-        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Home</a>
+        class="block text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors p-2">Home</a>
       <a href="about.html"
-        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">About</a>
+        class="block text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors p-2">About</a>
       <a href="services.html"
-        class="block text-sm font-medium text-neutral-600 hover:text-primary transition-colors p-2">Services</a>
+        class="block text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:text-primary transition-colors p-2">Services</a>
       <a href="contact.html"
-        class="block text-sm font-medium text-neutral-800 hover:text-primary transition-colors p-2">Contact</a>
+        class="block text-sm font-medium text-neutral-800 dark:text-neutral-200 hover:text-primary transition-colors p-2">Contact</a>
       <a href="index.html#calculator"
         class="block text-center bg-primary hover:bg-neutral-900 text-white px-5 py-3 rounded-full text-sm font-medium transition-all shadow-lg shadow-red-900/20">
         Get Quote
@@ -77,34 +89,35 @@
 
   <!-- Contact Content -->
   <!-- Contact Content -->
-  <header class="pt-40 pb-32 lg:pt-64 lg:pb-48 text-center text-white">
+  <header
+    class="pt-40 pb-32 lg:pt-64 lg:pb-48 text-center text-neutral-900 dark:text-white transition-colors duration-300">
     <h1 class="text-6xl md:text-8xl font-extrabold mb-8 animate-fade-up">Get in <span class="text-gradient">Touch</span>
     </h1>
-    <p class="text-xl md:text-2xl text-neutral-400 max-w-3xl mx-auto animate-fade-up delay-100">
+    <p class="text-xl md:text-2xl text-neutral-600 dark:text-neutral-400 max-w-3xl mx-auto animate-fade-up delay-100">
       Ready to start your project? We are here to help you every step of the way.
     </p>
   </header>
 
   <section class="max-w-4xl mx-auto px-6 pb-20">
-    <div class="glass p-8 md:p-12 rounded-3xl animate-fade-up delay-200">
+    <div class="glass p-8 md:p-12 rounded-3xl reveal-scale delay-200">
       <form class="space-y-6">
         <div class="grid md:grid-cols-2 gap-6">
           <div>
-            <label class="block text-sm font-medium text-neutral-300 mb-2">Name</label>
+            <label class="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">Name</label>
             <input type="text" placeholder="John Doe"
-              class="w-full bg-card border border-neutral-700 text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
+              class="w-full bg-white dark:bg-card border border-neutral-300 dark:border-neutral-700 text-neutral-900 dark:text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
           </div>
           <div>
-            <label class="block text-sm font-medium text-neutral-300 mb-2">Email</label>
+            <label class="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">Email</label>
             <input type="email" placeholder="john@example.com"
-              class="w-full bg-card border border-neutral-700 text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
+              class="w-full bg-white dark:bg-card border border-neutral-300 dark:border-neutral-700 text-neutral-900 dark:text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all">
           </div>
         </div>
 
         <div>
-          <label class="block text-sm font-medium text-neutral-300 mb-2">Message</label>
+          <label class="block text-sm font-medium text-neutral-700 dark:text-neutral-300 mb-2">Message</label>
           <textarea placeholder="Tell us about your project..." rows="4"
-            class="w-full bg-card border border-neutral-700 text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"></textarea>
+            class="w-full bg-white dark:bg-card border border-neutral-300 dark:border-neutral-700 text-neutral-900 dark:text-white rounded-xl px-4 py-3 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-all"></textarea>
         </div>
 
         <button type="submit"
@@ -116,56 +129,61 @@
 
     <!-- Contact Info Cards -->
     <div class="grid md:grid-cols-3 gap-6 mt-12">
-      <div class="glass p-6 rounded-xl text-center">
+      <div class="glass p-6 rounded-xl text-center reveal delay-100 hover-lift">
         <i class="fas fa-phone text-2xl text-primary mb-3"></i>
-        <p class="text-neutral-300">
+        <p class="text-neutral-600 dark:text-neutral-300">
           <a href="https://wa.me/252619744847" class="hover:text-primary transition-colors">+252 619744847</a><br>
           <a href="https://wa.me/252614417352" class="hover:text-primary transition-colors">+252 614417352</a>
         </p>
       </div>
-      <div class="glass p-6 rounded-xl text-center">
+      <div class="glass p-6 rounded-xl text-center reveal delay-200 hover-lift">
         <i class="fas fa-envelope text-2xl text-primary mb-3"></i>
-        <p class="text-neutral-300">info@printsign.com</p>
+        <p class="text-neutral-600 dark:text-neutral-300">info@printsign.com</p>
       </div>
-      <div class="glass p-6 rounded-xl text-center">
+      <div class="glass p-6 rounded-xl text-center reveal delay-300 hover-lift">
         <i class="fas fa-map-marker-alt text-2xl text-primary mb-3"></i>
-        <p class="text-neutral-300">Jama Tower, Room 203 Howlwadaag, Mogadishu</p>
+        <p class="text-neutral-600 dark:text-neutral-300">Jama Tower, Room 203 Howlwadaag, Mogadishu</p>
       </div>
     </div>
   </section>
 
   <!-- Map Section -->
-  <section class="w-full h-96 relative bg-neutral-800">
+  <section class="w-full h-96 relative bg-neutral-200 dark:bg-neutral-800 transition-colors duration-300">
     <iframe
       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.279644026365!2d45.31175631475871!3d2.043513798514101!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3d584270b2c15985%3A0xc35d792015560942!2sHowlwadaag%2C%20Mogadishu%2C%20Somalia!5e0!3m2!1sen!2s!4v1625574523556!5m2!1sen!2s"
-      width="100%" height="100%" style="border:0; filter: grayscale(1) invert(0.9) contrast(1.2);" allowfullscreen=""
-      loading="lazy"></iframe>
+      class="w-full h-full border-0 grayscale dark:invert-[.9] dark:contrast-[1.2] transition-all duration-300"
+      allowfullscreen="" loading="lazy"></iframe>
 
     <!-- Overlay Card -->
     <div class="absolute bottom-6 left-6 md:left-20 glass p-6 rounded-xl max-w-sm hidden md:block">
-      <h3 class="text-white font-bold mb-2">Visit our Office</h3>
-      <p class="text-neutral-400 text-sm mb-4">Come see our samples and discuss your project in person.</p>
+      <h3 class="text-neutral-900 dark:text-white font-bold mb-2">Visit our Office</h3>
+      <p class="text-neutral-600 dark:text-neutral-400 text-sm mb-4">Come see our samples and discuss your project in
+        person.</p>
       <a href="https://maps.google.com" target="_blank" class="text-primary text-sm font-medium hover:underline">Get
         Directions &rarr;</a>
     </div>
   </section>
 
   <!-- FAQ / Business Hours -->
-  <section class="py-20 bg-dark">
+  <section class="py-20 bg-white dark:bg-dark transition-colors duration-300">
     <div class="max-w-4xl mx-auto px-6 text-center">
-      <h2 class="text-3xl font-bold mb-10">Business <span class="text-gradient">Hours</span></h2>
+      <h2 class="text-3xl font-bold mb-10 text-neutral-900 dark:text-white">Business <span
+          class="text-gradient">Hours</span></h2>
       <div class="glass inline-block p-10 rounded-3xl">
         <div class="space-y-4 text-left">
-          <div class="flex justify-between items-center gap-12 border-b border-neutral-800 pb-2">
-            <span class="text-white font-medium">Monday - Thursday</span>
+          <div
+            class="flex justify-between items-center gap-12 border-b border-neutral-200 dark:border-neutral-800 pb-2 transition-colors">
+            <span class="text-neutral-900 dark:text-white font-medium">Monday - Thursday</span>
             <span class="text-primary">8:00 AM - 6:00 PM</span>
           </div>
-          <div class="flex justify-between items-center gap-12 border-b border-neutral-800 pb-2">
-            <span class="text-white font-medium">Friday</span>
+          <div
+            class="flex justify-between items-center gap-12 border-b border-neutral-200 dark:border-neutral-800 pb-2 transition-colors">
+            <span class="text-neutral-900 dark:text-white font-medium">Friday</span>
             <span class="text-neutral-500">Closed (Jum'a)</span>
           </div>
-          <div class="flex justify-between items-center gap-12 border-b border-neutral-800 pb-2">
-            <span class="text-white font-medium">Saturday - Sunday</span>
+          <div
+            class="flex justify-between items-center gap-12 border-b border-neutral-200 dark:border-neutral-800 pb-2 transition-colors">
+            <span class="text-neutral-900 dark:text-white font-medium">Saturday - Sunday</span>
             <span class="text-primary">9:00 AM - 5:00 PM</span>
           </div>
         </div>
@@ -183,8 +201,7 @@
   <section class="relative py-24 flex items-center justify-center overflow-hidden bg-black">
     <!-- Background Image with Overlay -->
     <div class="absolute inset-0 z-0">
-      <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1920"
-        alt="Social Background" class="w-full h-full object-cover opacity-60">
+      <img src="logo/Printsign logo.png" alt="Social Background" class="w-full h-full object-cover opacity-60">
       <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-black/80 mix-blend-multiply"></div>
     </div>
 
@@ -206,33 +223,38 @@
   </section>
 
   <!-- Footer -->
-  <footer class="bg-white border-t border-neutral-200 pt-16 pb-8 text-neutral-800">
+  <footer
+    class="bg-white dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 pt-16 pb-8 text-neutral-800 dark:text-neutral-200 transition-colors duration-300">
     <div class="max-w-7xl mx-auto px-6">
       <div class="grid md:grid-cols-4 gap-12 mb-12">
         <div class="col-span-1 md:col-span-2">
           <a href="#" class="block mb-4">
-            <img src="logo/logo.png" alt="PrintSign Logo"
-              class="h-16 w-auto drop-shadow-sm opacity-90 hover:opacity-100 transition-opacity">
+            <img src="logo/image.png" alt="PrintSign Logo"
+              class="h-16 w-auto drop-shadow-sm opacity-90 hover:opacity-100 transition-all duration-300 dark:brightness-0 dark:invert">
           </a>
-          <p class="text-neutral-600 max-w-sm">
+          <p class="text-neutral-600 dark:text-neutral-400 max-w-sm">
             Your trusted partner for all printing and branding solutions. Quality, speed, and affordability
             guaranteed.
           </p>
         </div>
         <div>
-          <h4 class="font-bold text-black mb-6">Links</h4>
+          <h4 class="font-bold text-neutral-900 dark:text-white mb-6">Links</h4>
           <ul class="space-y-3">
-            <li><a href="index.html" class="text-neutral-600 hover:text-primary transition-colors">Home</a>
+            <li><a href="index.html"
+                class="text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors">Home</a>
             </li>
-            <li><a href="about.html" class="text-neutral-600 hover:text-primary transition-colors">About</a>
+            <li><a href="about.html"
+                class="text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors">About</a>
             </li>
-            <li><a href="services.html" class="text-neutral-600 hover:text-primary transition-colors">Services</a></li>
-            <li><a href="contact.html" class="text-neutral-600 hover:text-primary transition-colors">Contact</a></li>
+            <li><a href="services.html"
+                class="text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors">Services</a></li>
+            <li><a href="contact.html"
+                class="text-neutral-600 dark:text-neutral-400 hover:text-primary transition-colors">Contact</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="font-bold text-black mb-6">Contact</h4>
-          <ul class="space-y-3 text-neutral-600">
+          <h4 class="font-bold text-neutral-900 dark:text-white mb-6">Contact</h4>
+          <ul class="space-y-3 text-neutral-600 dark:text-neutral-400">
             <li><i class="fas fa-map-marker-alt w-6 text-primary"></i> Jama Tower, Room 203 Howlwadaag, Mogadishu</li>
             <li><i class="fas fa-phone w-6 text-primary"></i>
               <a href="https://wa.me/252619744847" class="hover:text-primary transition-colors">+252 619744847</a> /
@@ -247,7 +269,7 @@
         </div>
       </div>
       <div class="border-t border-neutral-200 pt-8 text-center text-neutral-500 text-sm">
-        &copy; 2024 PrintSign Solutions. All rights reserved.
+        &copy; 2026 PrintSign Company. All rights reserved.
       </div>
     </div>
   </footer>
